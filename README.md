@@ -19,6 +19,8 @@ Execute `which kmeans-color-palette` to see where it was installed, probably in 
 ### With pipx (recommended for desktop applications)
 
 ```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
 pipx install kmeans-color-palette
 ```
 
